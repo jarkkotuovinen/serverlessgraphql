@@ -1,0 +1,31 @@
+{
+  "name": "todo-app-fullstack",
+  "version": "1.0.0",
+  "description": "Full-stack serverless todo app with Next.js, TypeScript, Redux, GraphQL, and AWS",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev:backend": "cd backend && npm run offline",
+    "dev:frontend": "cd frontend && npm run dev",
+    "deploy:backend:dev": "cd backend && npm run deploy:dev",
+    "deploy:backend:prod": "cd backend && npm run deploy:prod",
+    "build:frontend": "cd frontend && npm run build",
+    "start:frontend": "cd frontend && npm start",
+    "logs:backend": "cd backend && npm run logs",
+    "remove:backend": "cd backend && npm run remove"
+  },
+  "keywords": [
+    "nextjs",
+    "typescript",
+    "redux",
+    "graphql",
+    "aws",
+    "serverless",
+    "lambda",
+    "dynamodb",
+    "cognito",
+    "tailwind"
+  ],
+  "author": "",
+  "license": "MIT"
+}

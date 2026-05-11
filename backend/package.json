@@ -1,0 +1,30 @@
+{
+  "name": "todo-app-backend",
+  "version": "1.0.0",
+  "description": "Todo App Backend with GraphQL on AWS Lambda",
+  "scripts": {
+    "deploy": "serverless deploy",
+    "deploy:dev": "serverless deploy --stage dev",
+    "deploy:prod": "serverless deploy --stage prod",
+    "remove": "serverless remove",
+    "logs": "serverless logs -f graphql --tail",
+    "offline": "serverless offline start",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@apollo/server": "^4.10.0",
+    "@as-integrations/aws-lambda": "^3.1.0",
+    "aws-sdk": "^2.1540.0",
+    "graphql": "^16.8.1",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.133",
+    "@types/node": "^20.11.5",
+    "@types/uuid": "^9.0.7",
+    "serverless": "^3.38.0",
+    "serverless-esbuild": "^1.52.1",
+    "serverless-offline": "^13.3.3",
+    "typescript": "^5.3.3"
+  }
+}
